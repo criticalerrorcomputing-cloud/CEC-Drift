@@ -15,3 +15,7 @@ Drop in local GIFs, PNG or JPEG stills, or a supported video such as H.264 MP4. 
 Open **Updates** to check the release channel and schedule. By default Drift checks this public repository at launch and every five minutes while the panel is visible and playback is not suspended. Manual checks and optional automatic downloads are available. Stable skips prereleases. Beta includes them. **Update & restart** authorizes installation of the displayed release. No GitHub account is needed.
 
 This repository hosts releases, notes and installer checksums. See the release notes for testing scope and limitations.
+
+## Support development
+
+[Support development](https://www.criticalerrorcomputing.com/pages/support-development?source=critical-backgrounds-github) with an optional one-time contribution.
